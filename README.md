@@ -1,6 +1,7 @@
 - Professor: Paul A. Gagniuc
 - Faculty: Faculty of Engineering in Foreign Languages (FILS)
 - University: UPB
+- Subject: BioInformatics
 - Student: Pavel Denis-Iulian
 
 ---
