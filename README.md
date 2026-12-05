@@ -1,7 +1,7 @@
-Professor: Paul A. Gagniuc
-Faculty: Faculty of Engineering in Foreign Languages (FILS)
-University: UPB
-Student: Pavel Denis-Iulian
+- Professor: Paul A. Gagniuc
+- Faculty: Faculty of Engineering in Foreign Languages (FILS)
+- University: UPB
+- Student: Pavel Denis-Iulian
 
 ---
 
